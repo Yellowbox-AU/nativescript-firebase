@@ -33,6 +33,6 @@
 	"readmeFilename": "README.md",
 	"bootstrapper": "@nativescript/plugin-seed",
 	"dependencies": {
-		"@nativescript/firebase-messaging-core": "*"
+		"@nativescript/firebase-messaging-core": "2.4.4"
 	}
 }
